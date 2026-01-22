@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  🎓 <h1>🎓  <a href="index.html">LearnOnline</a></h1>
+</header>
+
+<div class="form-box">
+  <h2>Create Account</h2>
+
+  <form onsubmit="return validateRegister()">
+    <input type="text" id="Name" placeholder="Full Name" required>
+
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <input type="password" id="confirmPassword" placeholder="confirm Password">
+<p id="error" style="color: red;"></p>
+    <button type="submit">Register</button>
+  </form>
+
+  <p>Already registered? <a href="login.html">Login</a></p>
+</div>
+
+</body>
+</html>
